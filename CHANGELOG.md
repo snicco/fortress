@@ -1,3 +1,10 @@
+# [1.0.0-beta.48](https://github.com/snicco/enterprise/compare/1.0.0-beta.47...1.0.0-beta.48) (2026-12-28)
+
+
+### Bug Fixes
+
+* remove php 8.4 deprecations from bundled dependencies ([ad8f7a1](https://github.com/snicco/enterprise/commit/ad8f7a1f5cec00aa4e2a27a8e037dbd26f4e3a3c))
+
 # [1.0.0-beta.47](https://github.com/snicco/enterprise/compare/1.0.0-beta.46...1.0.0-beta.47) (2025-03-31)
 
 
